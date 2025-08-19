@@ -1,0 +1,15 @@
+Test/
+de2/
+work/
+db/
+incremental_db/
+output_files/
+simulation/
+*.mti
+*.mpf
+*.bak
+transcript
+*.wlf
+*.qpf
+*.qsf
+*.qws

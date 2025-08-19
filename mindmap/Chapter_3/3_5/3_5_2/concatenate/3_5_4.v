@@ -1,0 +1,10 @@
+module concatenate (out, a, b, c, d);
+
+    input [2:0] a;
+    input [1:0] b, c;
+    input d;
+    output [9:0] out;
+
+    assign out = {a[1:0], b, c, d, a[2]};
+
+endmodule

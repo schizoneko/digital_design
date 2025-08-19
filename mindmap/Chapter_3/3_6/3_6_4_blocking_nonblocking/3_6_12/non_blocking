@@ -1,0 +1,13 @@
+module nonblocking_comb(z, a, b, c, d);
+
+    input  a, b, c, d;
+    output z;
+
+    reg z, tmp1, tmp2;
+
+    always @(a, b, c, d) begin
+        tmp1 <= a & b;
+        tmp2 <= c & d;
+        z    <= tmp1 | tmp2;
+    end
+endmodule
